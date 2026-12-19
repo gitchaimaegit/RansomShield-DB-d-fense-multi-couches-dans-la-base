@@ -1,0 +1,74 @@
+
+Session altered.
+
+
+CON_NAME                                                                                                                                                                                                
+------------------------------                                                                                                                                                                          
+ORCLPDB                                                                                                                                                                                                 
+
+PL/SQL procedure successfully completed.
+
+
+User created.
+
+
+Grant succeeded.
+
+
+User created.
+
+
+Grant succeeded.
+
+
+Grant succeeded.
+
+GRANT EXECUTE ON SYS.DBMS_CRYPTO TO app_compta;  -- used by the simulated encryption (T2)
+                                              *
+ERROR at line 1:
+ORA-00933: SQL command not properly ended 
+
+
+
+User created.
+
+      CREATE JOB, CREATE ANY RESTORE POINT, DROP ANY RESTORE POINT,
+                  *
+ERROR at line 2:
+ORA-00990: missing or invalid privilege 
+
+
+
+Grant succeeded.
+
+
+Grant succeeded.
+
+
+Grant succeeded.
+
+
+Grant succeeded.
+
+
+Grant succeeded.
+
+
+Grant succeeded.
+
+
+USERNAME        ACCOUNT_STATUS                   DEFAULT_TABLESPACE                                                                                                                                     
+--------------- -------------------------------- ------------------------------                                                                                                                         
+SHIELD_OWNER    OPEN                             TS_SHIELD                                                                                                                                              
+SHIELD_ADMIN    OPEN                             TS_SHIELD                                                                                                                                              
+APP_COMPTA      OPEN                             TS_SHIELD                                                                                                                                              
+
+
+GRANTEE    PRIVILEGE                                                                                                                                                                                    
+---------- -------------------------                                                                                                                                                                    
+APP_COMPTA CREATE SESSION                                                                                                                                                                               
+APP_COMPTA DELETE ANY TABLE                                                                                                                                                                             
+APP_COMPTA INSERT ANY TABLE                                                                                                                                                                             
+APP_COMPTA SELECT ANY TABLE                                                                                                                                                                             
+APP_COMPTA UPDATE ANY TABLE                                                                                                                                                                             
+
