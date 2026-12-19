@@ -1,0 +1,32 @@
+
+System altered.
+
+
+System altered.
+
+
+System altered.
+
+
+Database altered.
+
+
+NAME                           LOG_MODE     FLASHBACK_ON                                                                                                                                                
+------------------------------ ------------ ------------------                                                                                                                                          
+ORCL                           ARCHIVELOG   YES                                                                                                                                                         
+
+
+NAME                                 TYPE        VALUE                                                                                                                                                  
+------------------------------------ ----------- ------------------------------                                                                                                                         
+db_recovery_file_dest                string      C:\app\chaimae\fast_recovery_a                                                                                                                         
+                                                 rea                                                                                                                                                    
+db_recovery_file_dest_size           big integer 10G                                                                                                                                                    
+
+NAME                                 TYPE        VALUE                                                                                                                                                  
+------------------------------------ ----------- ------------------------------                                                                                                                         
+db_flashback_retention_target        integer     1440                                                                                                                                                   
+
+OLDEST_FL RETENTION_TARGET FLASHBACK_SIZE                                                                                                                                                               
+--------- ---------------- --------------                                                                                                                                                               
+19-DEC-26             1440      209715200                                                                                                                                                               
+
