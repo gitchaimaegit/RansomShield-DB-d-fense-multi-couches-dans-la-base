@@ -1,0 +1,54 @@
+
+Session altered.
+
+
+CON_NAME                                                                                                                                                                                                
+------------------------------                                                                                                                                                                          
+ORCLPDB                                                                                                                                                                                                 
+
+PROPERTY_VALUE                                                                                                                                                                                          
+------------------------------                                                                                                                                                                          
+TEMP                                                                                                                                                                                                    
+
+
+no rows selected
+
+
+USERNAME        TEMPORARY_TABLESPACE                                                                                                                                                                    
+--------------- --------------------                                                                                                                                                                    
+SHIELD_OWNER    TEMP                                                                                                                                                                                    
+SHIELD_ADMIN    TEMP                                                                                                                                                                                    
+APP_COMPTA      TEMP                                                                                                                                                                                    
+
+
+PL/SQL procedure successfully completed.
+
+
+Database altered.
+
+
+User altered.
+
+
+User altered.
+
+
+User altered.
+
+
+PROPERTY_VALUE                                                                                                                                                                                          
+------------------------------                                                                                                                                                                          
+TS_SHIELD_TEMP                                                                                                                                                                                          
+
+
+TABLESPACE_NAME      FILE_NAME                                                                                                                                                                          
+-------------------- ----------------------------------------------------------------------                                                                                                             
+TS_SHIELD_TEMP       C:\APP\CHAIMAE\ORADATA\ORCL\ORCLPDB\TS_SHIELD_TEMP01.DBF                                                                                                                           
+
+
+USERNAME        TEMPORARY_TABLESPACE                                                                                                                                                                    
+--------------- --------------------                                                                                                                                                                    
+SHIELD_OWNER    TS_SHIELD_TEMP                                                                                                                                                                          
+SHIELD_ADMIN    TS_SHIELD_TEMP                                                                                                                                                                          
+APP_COMPTA      TS_SHIELD_TEMP                                                                                                                                                                          
+
