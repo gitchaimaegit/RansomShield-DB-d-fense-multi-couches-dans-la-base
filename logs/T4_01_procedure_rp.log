@@ -1,0 +1,26 @@
+
+Session altered.
+
+
+CON_NAME                                                                                                                                                                                                
+------------------------------                                                                                                                                                                          
+ORCLPDB                                                                                                                                                                                                 
+
+Procedure created.
+
+No errors.
+
+Grant succeeded.
+
+
+Grant succeeded.
+
+
+OBJECT_NAME                    STATUS                                                                                                                                                                   
+------------------------------ -------                                                                                                                                                                  
+PRC_RP_GLISSANT                VALID                                                                                                                                                                    
+
+
+NAME                                 TYPE        VALUE                                                                                                                                                  
+------------------------------------ ----------- ------------------------------                                                                                                                         
+job_queue_processes                  integer     160                                                                                                                                                    

@@ -1,0 +1,31 @@
+Connected.
+USER is "SHIELD_ADMIN"
+
+JOB_NAME             STATUS       DEBUT      ADDITIONAL_INFO                                                                                                                                            
+-------------------- ------------ ---------- ------------------------------------------------------------                                                                                               
+JOB_RP_GLISSANT      SUCCEEDED    21:51:02                                                                                                                                                              
+JOB_RP_GLISSANT      FAILED       21:51:02   ORA-38778: Restore point 'RP_GLISS_261223_215102' already ex                                                                                               
+                                             ists.                                                                                                                                                      
+                                             ORA-06512: at "SYS.PRC_RP_GLISSANT", line 7                                                                                                                
+                                             ORA-06512: at line 1                                                                                                                                       
+                                                                                                                                                                                                        
+JOB_RP_GLISSANT      SUCCEEDED    21:53:02                                                                                                                                                              
+JOB_RP_GLISSANT      SUCCEEDED    21:55:02                                                                                                                                                              
+JOB_RP_GLISSANT      SUCCEEDED    21:57:02                                                                                                                                                              
+JOB_RP_GLISSANT      SUCCEEDED    21:59:02                                                                                                                                                              
+JOB_RP_GLISSANT      SUCCEEDED    22:01:02                                                                                                                                                              
+
+7 rows selected.
+
+
+NAME                            SCN HEURE                                                                                                                                                               
+------------------------ ---------- --------                                                                                                                                                            
+RP_GLISS_261223_215702      6610573 21:57:02                                                                                                                                                            
+RP_GLISS_261223_215902      6610666 21:59:02                                                                                                                                                            
+RP_GLISS_261223_220102      6619092 22:01:02                                                                                                                                                            
+
+
+JOB_NAME             STATE                PROCHAIN                                                                                                                                                      
+-------------------- -------------------- --------                                                                                                                                                      
+JOB_RP_GLISSANT      SCHEDULED            22:03:02                                                                                                                                                      
+
