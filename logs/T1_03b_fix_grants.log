@@ -1,0 +1,33 @@
+
+Session altered.
+
+
+CON_NAME                                                                                                                                                                                                
+------------------------------                                                                                                                                                                          
+ORCLPDB                                                                                                                                                                                                 
+
+Grant succeeded.
+
+
+Grant succeeded.
+
+
+GRANTEE         PRIVILEGE                                                                                                                                                                               
+--------------- -------------------------                                                                                                                                                               
+SHIELD_ADMIN    ALTER SYSTEM                                                                                                                                                                            
+SHIELD_ADMIN    ALTER USER                                                                                                                                                                              
+SHIELD_ADMIN    CREATE JOB                                                                                                                                                                              
+SHIELD_ADMIN    CREATE PROCEDURE                                                                                                                                                                        
+SHIELD_ADMIN    CREATE SESSION                                                                                                                                                                          
+SHIELD_ADMIN    CREATE TABLE                                                                                                                                                                            
+SHIELD_ADMIN    CREATE TRIGGER                                                                                                                                                                          
+SHIELD_ADMIN    FLASHBACK ANY TABLE                                                                                                                                                                     
+SHIELD_ADMIN    SELECT ANY DICTIONARY                                                                                                                                                                   
+
+9 rows selected.
+
+
+GRANTEE         TABLE_NAME      PRIVILEGE                                                                                                                                                               
+--------------- --------------- -------------------------                                                                                                                                               
+APP_COMPTA      DBMS_CRYPTO     EXECUTE                                                                                                                                                                 
+
