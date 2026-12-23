@@ -1,0 +1,20 @@
+Connected.
+USER is "APP_COMPTA"
+
+600 rows updated.
+
+
+Commit complete.
+
+Connected.
+USER is "SHIELD_ADMIN"
+
+HEURE      UTILISATEUR  LIGNES_FENETRE      SEUIL SQL_ID        TEXTE_SQL                                                                                                                               
+---------- ------------ -------------- ---------- ------------- ---------------------------------------------------------------------------                                                             
+21:38:04   APP_COMPTA              600        500 c9fzt898rsj9a UPDATE shield_owner.factures SET montant = montant WHERE id_facture <= 600                                                              
+
+
+ERREURS_MONITOR                                                                                                                                                                                         
+---------------                                                                                                                                                                                         
+              0                                                                                                                                                                                         
+

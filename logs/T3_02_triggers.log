@@ -1,0 +1,16 @@
+Connected.
+USER is "SHIELD_OWNER"
+
+Trigger created.
+
+No errors.
+
+Trigger created.
+
+No errors.
+
+TRIGGER_NAME                   TABLE_NAME      TRIGGERING_EVENT     STATUS                                                                                                                              
+------------------------------ --------------- -------------------- --------                                                                                                                            
+TRG_SURV_DOCUMENTS             DOCUMENTS       UPDATE OR DELETE     ENABLED                                                                                                                             
+TRG_SURV_FACTURES              FACTURES        UPDATE OR DELETE     ENABLED                                                                                                                             
+

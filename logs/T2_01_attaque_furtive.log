@@ -1,7 +1,7 @@
 
 CURRENT_SCN HEURE_DEBUT                                                                                                                                                                                 
 ----------- --------------------                                                                                                                                                                        
-    6245382 2026-12-19 22:46:36                                                                                                                                                                         
+    6602440 2026-12-23 21:16:40                                                                                                                                                                         
 
 Connected.
 USER is "APP_COMPTA"
@@ -10,7 +10,7 @@ new  35:     IF MOD(v_n, 20) = 0 THEN
 old  37:       DBMS_SESSION.SLEEP(&pause_sec);
 new  37:       DBMS_SESSION.SLEEP(1);
 Documents encrypted : 2000                                                                                                                                                                              
-Duration (seconds)  : 103.8                                                                                                                                                                             
+Duration (seconds)  : 106.9                                                                                                                                                                             
 
 PL/SQL procedure successfully completed.
 

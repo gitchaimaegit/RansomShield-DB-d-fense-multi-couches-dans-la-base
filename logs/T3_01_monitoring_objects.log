@@ -1,0 +1,72 @@
+
+Session altered.
+
+
+CON_NAME                                                                                                                                                                                                
+------------------------------                                                                                                                                                                          
+ORCLPDB                                                                                                                                                                                                 
+
+Directory created.
+
+
+Grant succeeded.
+
+
+Grant succeeded.
+
+Connected.
+USER is "SHIELD_ADMIN"
+
+Table created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+Commit complete.
+
+
+Table created.
+
+
+Index created.
+
+
+Table created.
+
+
+Table created.
+
+
+Procedure created.
+
+No errors.
+
+Grant succeeded.
+
+
+OBJECT_NAME                    OBJECT_TYPE     STATUS                                                                                                                                                   
+------------------------------ --------------- -------                                                                                                                                                  
+IDX_EVT_SESSION                INDEX           VALID                                                                                                                                                    
+SYS_C007770                    INDEX           VALID                                                                                                                                                    
+SYS_C007773                    INDEX           VALID                                                                                                                                                    
+SYS_C007777                    INDEX           VALID                                                                                                                                                    
+JOURNALISER_DML                PROCEDURE       VALID                                                                                                                                                    
+ISEQ$$_73474                   SEQUENCE        VALID                                                                                                                                                    
+ISEQ$$_73478                   SEQUENCE        VALID                                                                                                                                                    
+ALERTES                        TABLE           VALID                                                                                                                                                    
+ERREURS_MONITOR                TABLE           VALID                                                                                                                                                    
+EVENEMENTS_DML                 TABLE           VALID                                                                                                                                                    
+SEUILS                         TABLE           VALID                                                                                                                                                    
+
+11 rows selected.
+
+
+NOM                      VALEUR DESCRIPTION                                                                                                                                                             
+-------------------- ---------- ------------------------------------------------------------                                                                                                            
+LIGNES_PAR_MINUTE           500 Rows modified by one session inside the window                                                                                                                          
+FENETRE_SEC                  60 Length of the sliding window in seconds                                                                                                                                 
+
