@@ -1,0 +1,22 @@
+
+CURRENT_SCN HEURE_DEBUT                                                                                                                                                                                 
+----------- --------------------                                                                                                                                                                        
+    6245382 2026-12-19 22:46:36                                                                                                                                                                         
+
+Connected.
+USER is "APP_COMPTA"
+old  35:     IF MOD(v_n, &taille_lot) = 0 THEN
+new  35:     IF MOD(v_n, 20) = 0 THEN
+old  37:       DBMS_SESSION.SLEEP(&pause_sec);
+new  37:       DBMS_SESSION.SLEEP(1);
+Documents encrypted : 2000                                                                                                                                                                              
+Duration (seconds)  : 103.8                                                                                                                                                                             
+
+PL/SQL procedure successfully completed.
+
+
+INFO                                              N                                                                                                                                                     
+---------------------------------------- ----------                                                                                                                                                     
+LISIBLES                                          0                                                                                                                                                     
+CHIFFRES                                       2000                                                                                                                                                     
+
