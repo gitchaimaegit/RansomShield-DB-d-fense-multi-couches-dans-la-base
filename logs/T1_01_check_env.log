@@ -1,0 +1,33 @@
+
+BANNER                                                                                                                                                                                                  
+--------------------------------------------------------------------------------                                                                                                                        
+Oracle Database 19c Enterprise Edition Release 19.0.0.0.0 - Production                                                                                                                                  
+
+
+NAME                           CDB LOG_MODE     FLASHBACK_ON                                                                                                                                            
+------------------------------ --- ------------ ------------------                                                                                                                                      
+ORCL                           YES ARCHIVELOG   NO                                                                                                                                                      
+
+
+NAME                                 TYPE        VALUE                                                                                                                                                  
+------------------------------------ ----------- ------------------------------                                                                                                                         
+db_recovery_file_dest                string                                                                                                                                                             
+db_recovery_file_dest_size           big integer 0                                                                                                                                                      
+
+    CON_ID CON_NAME                       OPEN MODE  RESTRICTED                                                                                                                                         
+---------- ------------------------------ ---------- ----------                                                                                                                                         
+         2 PDB$SEED                       READ ONLY  NO                                                                                                                                                 
+         3 ORCLPDB                        READ WRITE NO                                                                                                                                                 
+
+NAME                                                                                                                                                                                                    
+------------------------------                                                                                                                                                                          
+C:\APP\CHAIMAE\ORADATA\ORCL\SY                                                                                                                                                                          
+STEM01.DBF                                                                                                                                                                                              
+                                                                                                                                                                                                        
+C:\APP\CHAIMAE\ORADATA\ORCL\SY                                                                                                                                                                          
+SAUX01.DBF                                                                                                                                                                                              
+                                                                                                                                                                                                        
+C:\APP\CHAIMAE\ORADATA\ORCL\UN                                                                                                                                                                          
+DOTBS01.DBF                                                                                                                                                                                             
+                                                                                                                                                                                                        
+
