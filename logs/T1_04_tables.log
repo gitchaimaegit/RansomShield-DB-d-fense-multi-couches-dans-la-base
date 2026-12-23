@@ -1,0 +1,39 @@
+Connected.
+USER is "SHIELD_OWNER"
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table altered.
+
+
+Table altered.
+
+
+Table altered.
+
+
+TABLE_NAME      ROW_MOVEMENT                                                                                                                                                                            
+--------------- ------------                                                                                                                                                                            
+CLIENTS         ENABLED                                                                                                                                                                                 
+DOCUMENTS       ENABLED                                                                                                                                                                                 
+FACTURES        ENABLED                                                                                                                                                                                 
+
+
+TABLE_NAME      CONSTRAINT_NAME           C                                                                                                                                                             
+--------------- ------------------------- -                                                                                                                                                             
+CLIENTS         SYS_C007712               P                                                                                                                                                             
+CLIENTS         SYS_C007713               U                                                                                                                                                             
+DOCUMENTS       SYS_C007724               P                                                                                                                                                             
+DOCUMENTS       SYS_C007725               R                                                                                                                                                             
+FACTURES        SYS_C007720               P                                                                                                                                                             
+FACTURES        SYS_C007721               R                                                                                                                                                             
+
+6 rows selected.
+

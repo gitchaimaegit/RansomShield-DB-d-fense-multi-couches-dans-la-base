@@ -1,0 +1,29 @@
+Connected.
+USER is "SHIELD_OWNER"
+
+PL/SQL procedure successfully completed.
+
+
+INFO                                                   N                                                                                                                                                
+--------------------------------------------- ----------                                                                                                                                                
+CLIENTS                                              500                                                                                                                                                
+FACTURES                                            2000                                                                                                                                                
+DOCUMENTS                                           2000                                                                                                                                                
+
+
+    ID_DOC EXTRAIT                                                                                                                                                                                      
+---------- ---------------------------------------------                                                                                                                                                
+         1 FACTURE 1 - contenu lisible texte texte                                                                                                                                                      
+         2 FACTURE 2 - contenu lisible texte texte                                                                                                                                                      
+         3 FACTURE 3 - contenu lisible texte texte                                                                                                                                                      
+
+
+NB_FACTURES SOMME_MONTANTS  NB_PAYEES                                                                                                                                                                   
+----------- -------------- ----------                                                                                                                                                                   
+       2000     9086439.06        666                                                                                                                                                                   
+
+
+NB_DOCUMENTS OCTETS_TOTAL                                                                                                                                                                               
+------------ ------------                                                                                                                                                                               
+        2000      4000000                                                                                                                                                                               
+
