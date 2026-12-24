@@ -3,12 +3,12 @@ USER is "SHIELD_ADMIN"
 
 UTILISATEUR  VER TUE LIGNES_VUES DOCS_CHIFFRES SCN_REACTION  SCN_POINT POINT_RESTAURATION                                                                                                               
 ------------ --- --- ----------- ------------- ------------ ---------- ------------------------                                                                                                         
-APP_COMPTA   OUI OUI         520           520      6720708    6718224 RP_GLISS_261224_221302                                                                                                           
+APP_COMPTA   OUI OUI         520           520      6726879    6725057 RP_GLISS_261224_225702                                                                                                           
 
 
 PREMIERE ALERTE   REACTION SECONDES_REACTION                                                                                                                                                            
 -------- -------- -------- -----------------                                                                                                                                                            
-22:14:28 22:14:55 22:14:56              28.1                                                                                                                                                            
+22:58:37 22:59:04 22:59:05              28.1                                                                                                                                                            
 
 
 USERNAME        ACCOUNT_STATUS                                                                                                                                                                          
@@ -33,9 +33,9 @@ JOB_RP_GLISSANT      FALSE
 
 NAME                                                                                                                                    SCN HEURE                                                       
 -------------------------------------------------------------------------------------------------------------------------------- ---------- --------                                                    
-RP_GLISS_261224_220902                                                                                                              6717991 22:09:02                                                    
-RP_GLISS_261224_221102                                                                                                              6718083 22:11:02                                                    
-RP_GLISS_261224_221302                                                                                                              6718224 22:13:02                                                    
+RP_GLISS_261224_225502                                                                                                              6724966 22:55:02                                                    
+RP_GLISS_261224_225702                                                                                                              6725057 22:57:02                                                    
+RP_GLISS_261224_225902                                                                                                              6726718 22:59:02                                                    
 
 
 ERREURS_MONITOR                                                                                                                                                                                         
