@@ -1,0 +1,35 @@
+Connected.
+USER is "SHIELD_ADMIN"
+
+NB_EVENEMENTS LIGNES_TOTAL PREMIER  DERNIER                                                                                                                                                             
+------------- ------------ -------- --------                                                                                                                                                            
+         2000         2000 21:16:41 21:18:26                                                                                                                                                            
+
+
+MINUTE   UTILISATEUR      LIGNES                                                                                                                                                                        
+-------- ------------ ----------                                                                                                                                                                        
+21:16    APP_COMPTA          360                                                                                                                                                                        
+21:17    APP_COMPTA         1140                                                                                                                                                                        
+21:18    APP_COMPTA          500                                                                                                                                                                        
+
+
+HEURE      UTILISATEUR  LIGNES_FENETRE      SEUIL SQL_ID                                                                                                                                                
+---------- ------------ -------------- ---------- -------------                                                                                                                                         
+21:17:07   APP_COMPTA              501        500 7vcnr0u5qusb2                                                                                                                                         
+21:18:07   APP_COMPTA             1135        500 7vcnr0u5qusb2                                                                                                                                         
+
+
+TEXTE_SQL                                                                                                                                                                                               
+------------------------------------------------------------                                                                                                                                            
+SELECT SERIAL#, USERNAME, MACHINE, PROGRAM, SQL_ID FROM V$SE                                                                                                                                            
+
+
+SECONDES_AVANT_ALERTE                                                                                                                                                                                   
+---------------------                                                                                                                                                                                   
+                 26.4                                                                                                                                                                                   
+
+
+ERREURS_MONITOR                                                                                                                                                                                         
+---------------                                                                                                                                                                                         
+              0                                                                                                                                                                                         
+

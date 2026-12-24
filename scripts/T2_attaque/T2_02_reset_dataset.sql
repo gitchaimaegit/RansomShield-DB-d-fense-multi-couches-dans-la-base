@@ -21,3 +21,6 @@ FROM documents
 WHERE DBMS_LOB.INSTR(contenu, UTL_RAW.CAST_TO_RAW('FACTURE'), 1, 1) = 1;
 
 SPOOL OFF
+
+-- Go back to SYSDBA so the next script starts from the CDB root
+CONNECT / AS SYSDBA
