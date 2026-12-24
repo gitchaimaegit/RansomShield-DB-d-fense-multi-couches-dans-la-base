@@ -1,0 +1,33 @@
+Connected.
+USER is "SHIELD_OWNER"
+
+     TOTAL IDENTIQUES    ALTERES                                                                                                                                                                        
+---------- ---------- ----------                                                                                                                                                                        
+      2000       1480        520                                                                                                                                                                        
+
+
+NB_FACTURES SOMME_MONTANTS                                                                                                                                                                              
+----------- --------------                                                                                                                                                                              
+       2000     9086439.06                                                                                                                                                                              
+
+Connected.
+USER is "SHIELD_ADMIN"
+
+INCIDENTS_EN_BASE                                                                                                                                                                                       
+-----------------                                                                                                                                                                                       
+                1                                                                                                                                                                                       
+
+
+JOB_NAME             ENABL                                                                                                                                                                              
+-------------------- -----                                                                                                                                                                              
+JOB_RP_GLISSANT      FALSE                                                                                                                                                                              
+
+Connected.
+
+Session altered.
+
+
+USERNAME        ACCOUNT_STATUS                                                                                                                                                                          
+--------------- ---------------                                                                                                                                                                         
+APP_COMPTA      LOCKED                                                                                                                                                                                  
+

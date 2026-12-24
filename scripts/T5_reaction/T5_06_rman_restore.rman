@@ -1,0 +1,14 @@
+# ============================================================
+# T5_06_rman_restore.rman : point-in-time restore of the PDB ORCLPDB
+# to the SCN of the last clean restore point recorded by the automatic reaction
+# ============================================================
+RUN {
+  # Target: the SCN taken just before the attack
+  SET UNTIL SCN 6725057;
+  # Put back the datafiles of the PDB from the backup
+  RESTORE PLUGGABLE DATABASE orclpdb;
+  # Roll forward with the archived redo up to the SCN
+  RECOVER PLUGGABLE DATABASE orclpdb;
+  # Open the PDB on a new incarnation
+  ALTER PLUGGABLE DATABASE orclpdb OPEN RESETLOGS;
+}

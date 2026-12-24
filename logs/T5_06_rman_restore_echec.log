@@ -1,0 +1,41 @@
+
+Recovery Manager: Release 19.0.0.0.0 - Production on Thu Dec 24 23:03:28 2026
+Version 19.3.0.0.0
+
+Copyright (c) 1982, 2019, Oracle and/or its affiliates.  All rights reserved.
+
+connected to target database: ORCL (DBID=1775921024)
+
+RMAN> # ============================================================
+2> # T5_06_rman_restore.rman : point-in-time restore of the PDB ORCLPDB
+3> # to the SCN of the last clean restore point recorded by the automatic reaction
+4> # ============================================================
+5> RUN {
+6>   # Target: the SCN taken just before the attack
+7>   SET UNTIL SCN 6718224;
+8>   # Put back the datafiles of the PDB from the backup
+9>   RESTORE PLUGGABLE DATABASE orclpdb;
+10>   # Roll forward with the archived redo up to the SCN
+11>   RECOVER PLUGGABLE DATABASE orclpdb;
+12>   # Open the PDB on a new incarnation
+13>   ALTER PLUGGABLE DATABASE orclpdb OPEN RESETLOGS;
+14> }
+15> 
+executing command: SET until clause
+
+Starting restore at 24-DEC-26
+using target database control file instead of recovery catalog
+allocated channel: ORA_DISK_1
+channel ORA_DISK_1: SID=250 device type=DISK
+
+RMAN-00571: ===========================================================
+RMAN-00569: =============== ERROR MESSAGE STACK FOLLOWS ===============
+RMAN-00571: ===========================================================
+RMAN-03002: failure of restore command at 12/24/2026 23:03:32
+RMAN-06026: some targets not found - aborting restore
+RMAN-06023: no backup or copy of datafile 12 found to restore
+RMAN-06023: no backup or copy of datafile 11 found to restore
+RMAN-06023: no backup or copy of datafile 10 found to restore
+RMAN-06023: no backup or copy of datafile 9 found to restore
+
+Recovery Manager complete.
