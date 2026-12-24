@@ -1,0 +1,44 @@
+Connected.
+USER is "SHIELD_ADMIN"
+
+UTILISATEUR  VER TUE LIGNES_VUES DOCS_CHIFFRES SCN_REACTION  SCN_POINT POINT_RESTAURATION                                                                                                               
+------------ --- --- ----------- ------------- ------------ ---------- ------------------------                                                                                                         
+APP_COMPTA   OUI OUI         520           520      6720708    6718224 RP_GLISS_261224_221302                                                                                                           
+
+
+PREMIERE ALERTE   REACTION SECONDES_REACTION                                                                                                                                                            
+-------- -------- -------- -----------------                                                                                                                                                            
+22:14:28 22:14:55 22:14:56              28.1                                                                                                                                                            
+
+
+USERNAME        ACCOUNT_STATUS                                                                                                                                                                          
+--------------- ---------------                                                                                                                                                                         
+APP_COMPTA      LOCKED                                                                                                                                                                                  
+
+
+SESSIONS_APP_COMPTA                                                                                                                                                                                     
+-------------------                                                                                                                                                                                     
+                  0                                                                                                                                                                                     
+
+
+  CHIFFRES     SAUVES                                                                                                                                                                                   
+---------- ----------                                                                                                                                                                                   
+       520       1480                                                                                                                                                                                   
+
+
+JOB_NAME             ENABL                                                                                                                                                                              
+-------------------- -----                                                                                                                                                                              
+JOB_RP_GLISSANT      FALSE                                                                                                                                                                              
+
+
+NAME                                                                                                                                    SCN HEURE                                                       
+-------------------------------------------------------------------------------------------------------------------------------- ---------- --------                                                    
+RP_GLISS_261224_220902                                                                                                              6717991 22:09:02                                                    
+RP_GLISS_261224_221102                                                                                                              6718083 22:11:02                                                    
+RP_GLISS_261224_221302                                                                                                              6718224 22:13:02                                                    
+
+
+ERREURS_MONITOR                                                                                                                                                                                         
+---------------                                                                                                                                                                                         
+              0                                                                                                                                                                                         
+

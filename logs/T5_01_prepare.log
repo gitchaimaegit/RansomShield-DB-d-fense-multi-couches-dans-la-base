@@ -1,0 +1,26 @@
+Connected.
+USER is "SHIELD_OWNER"
+
+Grant succeeded.
+
+
+Grant succeeded.
+
+Connected.
+USER is "SHIELD_ADMIN"
+
+Table created.
+
+
+1 row created.
+
+
+Commit complete.
+
+
+NOM                      VALEUR DESCRIPTION                                                                                                                                                             
+-------------------- ---------- ------------------------------------------------------------                                                                                                            
+FENETRE_SEC                  60 Length of the sliding window in seconds                                                                                                                                 
+LIGNES_PAR_MINUTE           500 Rows modified by one session inside the window                                                                                                                          
+REACTION_AUTO                 1 1 = kill + lock + restore point, 0 = alert only                                                                                                                         
+

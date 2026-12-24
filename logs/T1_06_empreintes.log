@@ -1,0 +1,26 @@
+
+Session altered.
+
+
+Grant succeeded.
+
+Connected.
+USER is "SHIELD_OWNER"
+
+2000 rows updated.
+
+
+Commit complete.
+
+
+NB_EMPREINTES NB_DISTINCTES   LONGUEUR                                                                                                                                                                  
+------------- ------------- ----------                                                                                                                                                                  
+         2000          2000         64                                                                                                                                                                  
+
+
+    ID_DOC EMPREINTE                                                                                                                                                                                    
+---------- ------------------------                                                                                                                                                                     
+         1 E872BC0BCB4A6C3507E9...                                                                                                                                                                      
+         2 EACF693067A6ED4BA2B3...                                                                                                                                                                      
+         3 BB3F34FFA9B9BF83285C...                                                                                                                                                                      
+

@@ -1,0 +1,51 @@
+Connected.
+USER is "SHIELD_ADMIN"
+
+User altered.
+
+
+PL/SQL procedure successfully completed.
+
+Connected.
+USER is "SHIELD_OWNER"
+
+2000 rows updated.
+
+
+Commit complete.
+
+Connected.
+USER is "SHIELD_ADMIN"
+
+PL/SQL procedure successfully completed.
+
+
+2 rows deleted.
+
+
+2 rows deleted.
+
+
+0 rows deleted.
+
+
+0 rows deleted.
+
+
+Commit complete.
+
+
+USERNAME        ACCOUNT_STATUS                                                                                                                                                                          
+--------------- ---------------                                                                                                                                                                         
+APP_COMPTA      OPEN                                                                                                                                                                                    
+
+
+JOB_NAME             ENABL STATE                                                                                                                                                                        
+-------------------- ----- --------------------                                                                                                                                                         
+JOB_RP_GLISSANT      TRUE  SCHEDULED                                                                                                                                                                    
+
+
+DOCS_ILLISIBLES                                                                                                                                                                                         
+---------------                                                                                                                                                                                         
+              0                                                                                                                                                                                         
+
