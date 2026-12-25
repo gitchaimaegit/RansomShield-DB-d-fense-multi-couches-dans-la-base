@@ -1,14 +1,10 @@
 
 CURRENT_SCN HEURE_DEBUT                                                                                                                                                                                 
 ----------- --------------------                                                                                                                                                                        
-    6725170 2026-12-24 22:58:37                                                                                                                                                                         
+    6744788 2026-12-25 00:40:28                                                                                                                                                                         
 
 Connected.
 USER is "APP_COMPTA"
-old  35:     IF MOD(v_n, &taille_lot) = 0 THEN
-new  35:     IF MOD(v_n, 20) = 0 THEN
-old  37:       DBMS_SESSION.SLEEP(&pause_sec);
-new  37:       DBMS_SESSION.SLEEP(1);
 ERROR:
 ORA-03114: not connected to ORACLE 
 
