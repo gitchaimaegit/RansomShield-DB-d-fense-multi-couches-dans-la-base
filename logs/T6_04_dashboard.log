@@ -1,0 +1,13 @@
+Connected.
+USER is "SHIELD_ADMIN"
+
+MODE_NOM        SEUIL_MIN DETECTION  REACTION       PERDUS     SAUVES PCT_PERDUS PCT_SAUVES                                                                                                             
+-------------- ---------- ---------- ---------- ---------- ---------- ---------- ----------                                                                                                             
+SANS_DEFENSE          500 never      none             2000          0        100          0                                                                                                             
+SEUIL_SIMPLE         1500 never      none             2000          0        100          0                                                                                                             
+RANSOMSHIELD          500 26.2       27.5              520       1480         26         74                                                                                                             
+
+RansomShield: 1480 documents saved / 520 lost, detected in 26.2 s                                                                                                                                       
+
+PL/SQL procedure successfully completed.
+
