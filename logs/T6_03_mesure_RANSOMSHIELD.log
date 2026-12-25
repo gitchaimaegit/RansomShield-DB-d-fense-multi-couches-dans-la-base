@@ -1,0 +1,13 @@
+Connected.
+USER is "SHIELD_ADMIN"
+Mode RANSOMSHIELD: detected after 26.2 s, encrypted 520, saved 1480                                                                                                                                     
+
+PL/SQL procedure successfully completed.
+
+
+MODE_NOM            SEUIL      REACT   DETECT_S    REACT_S   CHIFFRES     SAUVES                                                                                                                        
+-------------- ---------- ---------- ---------- ---------- ---------- ----------                                                                                                                        
+SANS_DEFENSE          500          0                             2000          0                                                                                                                        
+SEUIL_SIMPLE         1500          0                             2000          0                                                                                                                        
+RANSOMSHIELD          500          1       26.2       27.5        520       1480                                                                                                                        
+

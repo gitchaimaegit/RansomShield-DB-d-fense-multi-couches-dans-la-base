@@ -1,0 +1,29 @@
+Connected.
+USER is "SHIELD_OWNER"
+
+PL/SQL procedure successfully completed.
+
+
+TRIGGER_NAME           STATUS                                                                                                                                                                           
+---------------------- --------                                                                                                                                                                         
+TRG_SURV_DOCUMENTS     ENABLED                                                                                                                                                                          
+TRG_SURV_FACTURES      ENABLED                                                                                                                                                                          
+
+Connected.
+USER is "SHIELD_ADMIN"
+
+1 row updated.
+
+
+1 row updated.
+
+
+Commit complete.
+
+
+NOM                      VALEUR                                                                                                                                                                         
+-------------------- ----------                                                                                                                                                                         
+FENETRE_SEC                  60                                                                                                                                                                         
+LIGNES_PAR_MINUTE           500                                                                                                                                                                         
+REACTION_AUTO                 1                                                                                                                                                                         
+

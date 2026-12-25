@@ -1,0 +1,11 @@
+Connected.
+USER is "SHIELD_ADMIN"
+Mode SANS_DEFENSE: detected after never s, encrypted 2000, saved 0                                                                                                                                      
+
+PL/SQL procedure successfully completed.
+
+
+MODE_NOM            SEUIL      REACT   DETECT_S    REACT_S   CHIFFRES     SAUVES                                                                                                                        
+-------------- ---------- ---------- ---------- ---------- ---------- ----------                                                                                                                        
+SANS_DEFENSE          500          0                             2000          0                                                                                                                        
+

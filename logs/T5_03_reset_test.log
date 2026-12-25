@@ -20,16 +20,16 @@ USER is "SHIELD_ADMIN"
 PL/SQL procedure successfully completed.
 
 
-1 row deleted.
+521 rows deleted.
 
 
-1 row deleted.
-
-
-0 rows deleted.
+2 rows deleted.
 
 
 0 rows deleted.
+
+
+1 row deleted.
 
 
 Commit complete.
