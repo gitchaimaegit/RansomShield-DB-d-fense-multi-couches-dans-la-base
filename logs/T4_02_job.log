@@ -1,0 +1,18 @@
+Connected.
+USER is "SHIELD_ADMIN"
+
+PL/SQL procedure successfully completed.
+
+
+PL/SQL procedure successfully completed.
+
+
+JOB_NAME             ENABL STATE                REPEAT_INTERVAL               RUN_COUNT FAILURE_COUNT                                                                                                   
+-------------------- ----- -------------------- ---------------------------- ---------- -------------                                                                                                   
+JOB_RP_GLISSANT      TRUE  SCHEDULED            FREQ=MINUTELY;INTERVAL=2              1             1                                                                                                   
+
+
+NAME                            SCN TIME                             GAR                                                                                                                                
+------------------------ ---------- -------------------------------- ---                                                                                                                                
+RP_GLISS_261223_215102      6610338 2026-12-23 21:51:02              YES                                                                                                                                
+
