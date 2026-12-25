@@ -1,12 +1,12 @@
 -- ============================================================
--- T1_06_empreintes.sql
+-- T1_07_empreintes.sql
 -- Store a SHA-256 hash of every document (integrity check after a restore)
 -- Run as SYSDBA: sqlplus / as sysdba
 -- ============================================================
 SET LINESIZE 200 PAGESIZE 100
 COL empreinte FORMAT A24
 
-SPOOL logs\T1_06_empreintes.log
+SPOOL logs\T1_07_empreintes.log
 
 ALTER SESSION SET CONTAINER = ORCLPDB;
 GRANT EXECUTE ON SYS.DBMS_CRYPTO TO shield_owner;

@@ -1,6 +1,6 @@
 -- ============================================================
 -- T5_08_integrite.sql
--- Integrity check against the SHA-256 hashes stored in T1_06
+-- Integrity check against the SHA-256 hashes stored in T1_07
 -- Run: @scripts\T5_reaction\T5_08_integrite.sql avant   (or: apres)
 -- ============================================================
 SET LINESIZE 200 PAGESIZE 100
