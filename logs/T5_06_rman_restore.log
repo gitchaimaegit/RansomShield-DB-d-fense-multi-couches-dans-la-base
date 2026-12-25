@@ -1,0 +1,55 @@
+
+Recovery Manager: Release 19.0.0.0.0 - Production on Thu Dec 24 23:09:10 2026
+Version 19.3.0.0.0
+
+Copyright (c) 1982, 2019, Oracle and/or its affiliates.  All rights reserved.
+
+connected to target database: ORCL (DBID=1775921024)
+
+RMAN> # ============================================================
+2> # T5_06_rman_restore.rman : point-in-time restore of the PDB ORCLPDB
+3> # to the SCN of the last clean restore point recorded by the automatic reaction
+4> # ============================================================
+5> RUN {
+6>   # Target: the SCN taken just before the attack
+7>   SET UNTIL SCN 6725057;
+8>   # Put back the datafiles of the PDB from the backup
+9>   RESTORE PLUGGABLE DATABASE orclpdb;
+10>   # Roll forward with the archived redo up to the SCN
+11>   RECOVER PLUGGABLE DATABASE orclpdb;
+12>   # Open the PDB on a new incarnation
+13>   ALTER PLUGGABLE DATABASE orclpdb OPEN RESETLOGS;
+14> }
+15> 
+executing command: SET until clause
+
+Starting restore at 24-DEC-26
+using target database control file instead of recovery catalog
+allocated channel: ORA_DISK_1
+channel ORA_DISK_1: SID=250 device type=DISK
+
+channel ORA_DISK_1: starting datafile backup set restore
+channel ORA_DISK_1: specifying datafile(s) to restore from backup set
+channel ORA_DISK_1: restoring datafile 00009 to C:\APP\CHAIMAE\ORADATA\ORCL\ORCLPDB\SYSTEM01.DBF
+channel ORA_DISK_1: restoring datafile 00010 to C:\APP\CHAIMAE\ORADATA\ORCL\ORCLPDB\SYSAUX01.DBF
+channel ORA_DISK_1: restoring datafile 00011 to C:\APP\CHAIMAE\ORADATA\ORCL\ORCLPDB\UNDOTBS01.DBF
+channel ORA_DISK_1: restoring datafile 00012 to C:\APP\CHAIMAE\ORADATA\ORCL\ORCLPDB\USERS01.DBF
+channel ORA_DISK_1: restoring datafile 00015 to C:\APP\CHAIMAE\ORADATA\ORCL\ORCLPDB\TS_SHIELD01.DBF
+channel ORA_DISK_1: reading from backup piece C:\APP\CHAIMAE\FAST_RECOVERY_AREA\ORCL\EEA3F3AF12334DDD8DC3A95B7ED4BB5A\BACKUPSET\2026_12_24\O1_MF_NNNDF_RSHIELD_PDB_OLV8K35T_.BKP
+channel ORA_DISK_1: piece handle=C:\APP\CHAIMAE\FAST_RECOVERY_AREA\ORCL\EEA3F3AF12334DDD8DC3A95B7ED4BB5A\BACKUPSET\2026_12_24\O1_MF_NNNDF_RSHIELD_PDB_OLV8K35T_.BKP tag=RSHIELD_PDB
+channel ORA_DISK_1: restored backup piece 1
+channel ORA_DISK_1: restore complete, elapsed time: 00:00:25
+Finished restore at 24-DEC-26
+
+Starting recover at 24-DEC-26
+using channel ORA_DISK_1
+
+
+starting media recovery
+media recovery complete, elapsed time: 00:00:00
+
+Finished recover at 24-DEC-26
+
+Statement processed
+
+Recovery Manager complete.

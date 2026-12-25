@@ -1,0 +1,10 @@
+# ============================================================
+# T5_05_rman_backup.rman : full compressed backup of the pluggable database ORCLPDB
+# Run: rman target / cmdfile=scripts\T5_reaction\T5_05_rman_backup.rman log=logs\T5_05_rman_backup.log
+# ============================================================
+# Keep a control file backup with every backup (needed for a restore)
+CONFIGURE CONTROLFILE AUTOBACKUP ON;
+# Compressed backup set of the PDB, tagged so it is easy to find
+BACKUP AS COMPRESSED BACKUPSET PLUGGABLE DATABASE orclpdb TAG 'RSHIELD_PDB';
+# Show what exists now
+LIST BACKUP OF PLUGGABLE DATABASE orclpdb SUMMARY;

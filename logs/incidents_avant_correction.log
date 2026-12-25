@@ -1,0 +1,4 @@
+2026-12-24 21:45:52 REACTION SKIPPED trusted account user=SHIELD_OWNER sid=7
+2026-12-24 21:47:11 KILL FAILED ORA-00031: session marked for kill
+2026-12-24 21:47:13 REACTION user=APP_COMPTA sid=7 serial=41090 locked=OUI killed=NON docs_encrypted=520 scn_reaction=6699256 clean_restore_point=RP_GLISS_261224_214502 scn_point=6697374
+2026-12-24 21:48:54 REACTION SKIPPED trusted account user=SHIELD_OWNER sid=7

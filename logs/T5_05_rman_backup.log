@@ -1,0 +1,52 @@
+
+Recovery Manager: Release 19.0.0.0.0 - Production on Thu Dec 24 22:52:13 2026
+Version 19.3.0.0.0
+
+Copyright (c) 1982, 2019, Oracle and/or its affiliates.  All rights reserved.
+
+connected to target database: ORCL (DBID=1775921024)
+
+RMAN> # ============================================================
+2> # T5_05_rman_backup.rman : full compressed backup of the pluggable database ORCLPDB
+3> # Run: rman target / cmdfile=scripts\T5_reaction\T5_05_rman_backup.rman log=logs\T5_05_rman_backup.log
+4> # ============================================================
+5> # Keep a control file backup with every backup (needed for a restore)
+6> CONFIGURE CONTROLFILE AUTOBACKUP ON;
+7> # Compressed backup set of the PDB, tagged so it is easy to find
+8> BACKUP AS COMPRESSED BACKUPSET PLUGGABLE DATABASE orclpdb TAG 'RSHIELD_PDB';
+9> # Show what exists now
+10> LIST BACKUP OF PLUGGABLE DATABASE orclpdb SUMMARY;
+11> 
+using target database control file instead of recovery catalog
+new RMAN configuration parameters:
+CONFIGURE CONTROLFILE AUTOBACKUP ON;
+new RMAN configuration parameters are successfully stored
+
+Starting backup at 24-DEC-26
+allocated channel: ORA_DISK_1
+channel ORA_DISK_1: SID=250 device type=DISK
+channel ORA_DISK_1: starting compressed full datafile backup set
+channel ORA_DISK_1: specifying datafile(s) in backup set
+input datafile file number=00010 name=C:\APP\CHAIMAE\ORADATA\ORCL\ORCLPDB\SYSAUX01.DBF
+input datafile file number=00009 name=C:\APP\CHAIMAE\ORADATA\ORCL\ORCLPDB\SYSTEM01.DBF
+input datafile file number=00015 name=C:\APP\CHAIMAE\ORADATA\ORCL\ORCLPDB\TS_SHIELD01.DBF
+input datafile file number=00011 name=C:\APP\CHAIMAE\ORADATA\ORCL\ORCLPDB\UNDOTBS01.DBF
+input datafile file number=00012 name=C:\APP\CHAIMAE\ORADATA\ORCL\ORCLPDB\USERS01.DBF
+channel ORA_DISK_1: starting piece 1 at 24-DEC-26
+channel ORA_DISK_1: finished piece 1 at 24-DEC-26
+piece handle=C:\APP\CHAIMAE\FAST_RECOVERY_AREA\ORCL\EEA3F3AF12334DDD8DC3A95B7ED4BB5A\BACKUPSET\2026_12_24\O1_MF_NNNDF_RSHIELD_PDB_OLV8K35T_.BKP tag=RSHIELD_PDB comment=NONE
+channel ORA_DISK_1: backup set complete, elapsed time: 00:00:35
+Finished backup at 24-DEC-26
+
+Starting Control File and SPFILE Autobackup at 24-DEC-26
+piece handle=C:\APP\CHAIMAE\FAST_RECOVERY_AREA\ORCL\AUTOBACKUP\2026_12_24\O1_MF_S_1252882374_OLV8L6L1_.BKP comment=NONE
+Finished Control File and SPFILE Autobackup at 24-DEC-26
+
+
+List of Backups
+===============
+Key     TY LV S Device Type Completion Time #Pieces #Copies Compressed Tag
+------- -- -- - ----------- --------------- ------- ------- ---------- ---
+5       B  F  A DISK        24-DEC-26       1       1       YES        RSHIELD_PDB
+
+Recovery Manager complete.
